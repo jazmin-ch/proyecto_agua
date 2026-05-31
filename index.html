@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Campaña sobre el Agua</title>
+
+    <style>
+        .portada{
+
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+    background:linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+
+    url("/static/agua.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+}
+
+.portada h1{
+
+    font-size:70px;
+    margin-bottom:20px;
+
+}
+
+.portada p{
+
+    font-size:28px;
+    width:70%;
+
+}
+
+.portada h3{
+      color : #d8b4fe;
+    text-shadow : 2px 2px 8px black; 
+
+    margin-top:30px;
+    font-size:24px;
+
+}
+
+.boton-portada{
+  
+
+    margin-top:40px;
+    width:300px;
+    padding:20px;
+    font-size:24px;
+    border-radius:15px;
+
+}
+
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial;
+            background: linear-gradient(to bottom, #bde0fe, #caf0f8);
+        }
+
+        .contenedor{
+            width:85%;
+            max-width:900px;
+            margin:auto;
+            margin-top:40px;
+            margin-bottom:40px;
+            background:white;
+            padding:35px;
+            border-radius:25px;
+            box-shadow:0px 0px 20px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            text-align:center;
+            color:#0077b6;
+            font-size:40px;
+        }
+
+        .intro{
+            text-align:center;
+            font-size:20px;
+            margin-bottom:40px;
+        }
+
+        .pregunta{
+            background:#f1fbff;
+            padding:20px;
+            margin-top:25px;
+            border-radius:18px;
+            transition:0.3s;
+        }
+
+        .pregunta:hover{
+            transform:scale(1.02);
+            background:#dff6ff;
+        }
+
+        h3{
+            color:#023e8a;
+        }
+
+        label{
+            display:block;
+            margin-top:10px;
+            font-size:18px;
+        }
+
+        button{
+            width:100%;
+            margin-top:40px;
+            padding:18px;
+            border:none;
+            border-radius:15px;
+            background:#0096c7;
+            color:white;
+            font-size:22px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#0077b6;
+        }
+
+        .barra{
+            width:100%;
+            height:20px;
+            background:#d9edff;
+            border-radius:20px;
+            margin-bottom:30px;
+            overflow:hidden;
+        }
+
+        .progreso{
+            width:100%;
+            height:100%;
+            background:#00b4d8;
+        }
+        #resultado{
+
+    margin-top:40px;
+    padding:30px;
+    border-radius:20px;
+    background:#e0f7ff;
+    text-align:center;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.2);
+  animation: aparecer 1s ease;
+border:4px solid #90e0ef;
+
+}
+
+#resultado h1{
+
+    color:#0077b6;
+    font-size:60px;
+
+}
+
+#resultado p{
+
+    font-size:22px;
+    color:#023e8a;
+
+}
+
+        footer{
+            text-align:center;
+            margin-top:40px;
+            color:gray;
+        }
+        .informacion{
+
+    max-width:1000px;
+    margin:50px auto;
+    padding:20px;
+
+}
+
+.tarjeta{
+
+    background:white;
+    padding:25px;
+    margin:25px 0;
+    border-radius:20px;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.15);
+
+}
+
+.tarjeta h2{
+
+    color:#0077b6;
+
+}
+
+.tarjeta p{
+
+    font-size:18px;
+    line-height:1.6;
+
+}
+        @keyframes aparecer{
+
+    0%{
+
+        opacity:0;
+        transform:scale(0.7) translateY(40px);
+
+    }
+
+    60%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        opacity:1;
+        transform:scale(1) translateY(0px);
+
+    }
+
+}
+
+    </style>
+
+</head>
+
+<body>
+    <div class="portada">
+
+    <h1>💧 Cuidemos el Agua 🌎</h1>
+
+    <p>
+        Campaña de concientización sobre la contaminación del agua.
+    </p>
+
+    <h3>
+        Proyecto realizado por:
+        <br><br>
+
+        Jazmín C<br>
+        Renzo R<br>
+        Martina S<br><br>
+
+        6° Naturales
+    </h3>
+
+    
+</div>
+<section class="informacion">
+
+    <div class="tarjeta">
+        <h2>🌎 ¿Sabías que?</h2>
+
+        <p>🐢 Muchos animales marinos confunden plásticos con alimento.</p>
+
+        <p>🧴 Una botella de plástico puede permanecer cientos de años en el ambiente.</p>
+
+        <p>🚰 El agua limpia es un recurso esencial para toda forma de vida.</p>
+    </div>
+
+    <div class="tarjeta">
+        <h2>💧 ¿Cómo podés ayudar?</h2>
+
+        <p>✅ Reducí el uso de plásticos de un solo uso.</p>
+
+        <p>✅ No arrojes basura en la vía pública.</p>
+
+        <p>✅ Reciclá siempre que sea posible.</p>
+
+        <p>✅ Utilizá el agua de manera responsable.</p>
+    </div>
+
+    <div class="tarjeta">
+        <h2>🌊 Cada gota cuenta</h2>
+
+        <p>
+            Cuidar el agua hoy es proteger la vida de mañana.
+        </p>
+    </div>
+
+</section>
+
+<a href="#encuesta">
+        <button class="boton-portada">
+            Comenzar encuesta
+        </button>
+    </a>
+
+    <div class="contenedor">
+
+        <h1>💧 Cuidemos el Agua 💧</h1>
+
+        <p class="intro">
+            La contaminación del agua es uno de los problemas ambientales más graves del mundo.
+            Esta encuesta busca generar conciencia sobre nuestros hábitos diarios y cómo afectan al planeta.
+        </p>
+
+        <div class="barra">
+            <div class="progreso"></div>
+        </div>
+
+        <form id="encuesta">
+
+            <div class="pregunta">
+                <h3>1. ¿Cerrás la canilla mientras te cepillás?</h3>
+
+                <label><input type="radio" name="p1"> Sí</label>
+                <label><input type="radio" name="p1"> No</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>2. ¿Tirás aceite por la pileta?</h3>
+
+                <label><input type="radio" name="p2"> Sí</label>
+                <label><input type="radio" name="p2"> No</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>3. ¿Creés importante ahorrar agua?</h3>
+
+                <label><input type="radio" name="p3"> Sí</label>
+                <label><input type="radio" name="p3"> No</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>4. ¿Reutilizás agua alguna vez?</h3>
+
+                <label><input type="radio" name="p4"> Sí</label>
+                <label><input type="radio" name="p4"> No</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>5. ¿Sabías que solo una pequeña parte del agua del planeta es potable?</h3>
+
+                <label><input type="radio" name="p5"> Sí</label>
+                <label><input type="radio" name="p5"> No</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>6. ¿Creés que las fábricas contaminan ríos y mares?</h3>
+
+                <label><input type="radio" name="p6"> Sí</label>
+                <label><input type="radio" name="p6"> No</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>7. ¿Dejás correr agua innecesariamente?</h3>
+
+                <label><input type="radio" name="p7"> Sí</label>
+                <label><input type="radio" name="p7"> No</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>8. ¿Creés que la contaminación del agua afecta a los animales?</h3>
+
+                <label><input type="radio" name="p8"> Sí</label>
+                <label><input type="radio" name="p8"> No</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>9. ¿Usás productos contaminantes sin pensar en el impacto ambiental?</h3>
+
+                <label><input type="radio" name="p9"> Sí</label>
+                <label><input type="radio" name="p9"> No</label>
+            </div>
+
+            <div class="pregunta">
+                <h3>10. ¿Participarías en campañas para cuidar el agua?</h3>
+
+                <label><input type="radio" name="p10"> Sí</label>
+                <label><input type="radio" name="p10"> No</label>
+            </div>
+
+            <button type="button"
+            onclick="calcularResultado()">
+                Ver resultado
+            </button>
+            <div id="resultado"></div>
+    
+
+        </form>
+
+        <footer>
+            Proyecto escolar sobre la contaminación del agua 🌎
+        </footer>
+
+    </div>
+
+    <script>
+
+        function calcularResultado(){
+
+    let puntaje = 0;
+
+    let respuestasBuenas = [
+        "p1",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p8",
+        "p10"
+    ];
+
+    respuestasBuenas.forEach(function(pregunta){
+
+        let opciones = document.getElementsByName(pregunta);
+
+        if(opciones[0].checked){
+            puntaje++;
+        }
+
+    });
+
+    let mensaje = "";
+
+    if(puntaje >= 7){
+
+        mensaje =
+        "🌎 EXCELENTE\n\n" +
+        "Tenés una gran conciencia ambiental y ayudás a cuidar el agua.";
+
+    }
+
+    else if(puntaje >= 4){
+
+        mensaje =
+        "💧 MUY BIEN\n\n" +
+        "Tenés buenos hábitos, aunque todavía podés mejorar.";
+
+    }
+
+    else{
+
+        mensaje =
+        "⚠️ ATENCIÓN\n\n" +
+        "Es importante reflexionar más sobre el cuidado del agua.";
+
+    }
+
+    document.getElementById("resultado").innerHTML =
+
+"<h2>🌎 Resultado Final</h2>" +
+
+"<h1>" + puntaje + "/7</h1>" +
+
+"<p>" + mensaje + "</p>";
+
+}
+    </script>
+
+</body>
+
+</html>
